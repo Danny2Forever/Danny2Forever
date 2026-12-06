@@ -9,7 +9,7 @@
 # My States
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-361%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-363%20hrs%2014%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -25,17 +25,16 @@
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 53 mins        ████████░░░░░░░░░░░░░░░░░   30.72 % 
-Python                   1 hr 11 mins        █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-JSON                     1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-HTML                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
+TypeScript               1 hr 53 mins        ████████░░░░░░░░░░░░░░░░░   32.61 % 
+JSON                     1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
+Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+HTML                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+Text                     39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
 
 🐱‍💻 Projects: 
-TCG-Pocket-Binder        2 hrs 54 mins       ████████████░░░░░░░░░░░░░   47.35 % 
-Jarvis                   1 hr 18 mins        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
-WinHyprland              1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   16.60 % 
-hermes-agent-0.23.4      53 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+TCG-Pocket-Binder        2 hrs 54 mins       █████████████░░░░░░░░░░░░   50.27 % 
+hermes-agent-0.23.4      1 hr 33 mins        ███████░░░░░░░░░░░░░░░░░░   27.01 % 
+Jarvis                   1 hr 18 mins        ██████░░░░░░░░░░░░░░░░░░░   22.72 % 
 ```
 
 
