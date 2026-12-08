@@ -9,7 +9,7 @@
 # My States
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-363%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-366%20hrs%2011%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -25,18 +25,18 @@
 
 ```text
 💬 Programming Languages: 
-JSON                     1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   22.33 % 
-TypeScript               1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   21.97 % 
-Other                    1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
-Lua                      51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
-Python                   45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+JSON                     1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
+TypeScript               1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
+Python                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Other                    1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+JavaScript               1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
 
 🐱‍💻 Projects: 
-TCG-Pocket-Binder        2 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   33.86 % 
-vscode-arch-migration    2 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   31.79 % 
-hermes-agent-0.23.4      1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   18.20 % 
-Jarvis                   1 hr 18 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Downloads                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+vscode-arch-migration    4 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   37.06 % 
+TCG-Pocket-Binder        2 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
+hermes-agent-0.23.4      1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+yugioh                   1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+Jarvis                   1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
 ```
 
 
