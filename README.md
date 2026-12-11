@@ -25,18 +25,18 @@
 
 ```text
 💬 Programming Languages: 
-JSON                     1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
-TypeScript               1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Python                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-Other                    1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-JavaScript               1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
+TypeScript               1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   22.66 % 
+Python                   1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.83 % 
+JavaScript               1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+JSON                     1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Lua                      51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
 
 🐱‍💻 Projects: 
-vscode-arch-migration    4 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   37.06 % 
-TCG-Pocket-Binder        2 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
-hermes-agent-0.23.4      1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
-yugioh                   1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-Jarvis                   1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+vscode-arch-migration    4 hrs 13 mins       █████████████░░░░░░░░░░░░   50.80 % 
+TCG-Pocket-Binder        2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   24.46 % 
+yugioh                   1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
+hermes-agent-0.23.4      39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+Downloads                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 ```
 
 
