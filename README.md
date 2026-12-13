@@ -9,7 +9,7 @@
 # My States
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-369%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-371%20hrs%2052%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -25,18 +25,18 @@
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   29.33 % 
-JSON                     1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
-Python                   1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-Lua                      1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-JavaScript               1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Other                    3 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   31.01 % 
+JSON                     1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+Python                   1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Lua                      1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+JavaScript               1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
 
 🐱‍💻 Projects: 
-85569ed3-257a-463a-bf25-35 hrs 25 mins       ███████████░░░░░░░░░░░░░░   44.39 % 
-vscode-arch-migration    4 hrs 38 mins       █████████░░░░░░░░░░░░░░░░   37.98 % 
-yugioh                   1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
-hermes-agent-0.23.4      39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
-Downloads                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+85569ed3-257a-463a-bf25-35 hrs 25 mins       ████████████░░░░░░░░░░░░░   46.94 % 
+vscode-arch-migration    4 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   40.16 % 
+yugioh                   1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Downloads                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 ```
 
 
