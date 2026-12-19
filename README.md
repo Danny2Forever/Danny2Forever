@@ -25,17 +25,10 @@
 
 ```text
 💬 Programming Languages: 
-Other                    3 hrs 3 mins        █████████████░░░░░░░░░░░░   51.64 % 
-Markdown                 59 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
-JSON                     48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-Lua                      33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
-CSS                      15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-85569ed3-257a-463a-bf25-35 hrs 25 mins       ███████████████████████░░   91.42 % 
-vscode-arch-migration    24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
-Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
-yugioh                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+No Activity Tracked This Week
 ```
 
 
