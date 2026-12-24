@@ -25,10 +25,13 @@
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    43 mins             ███████████████████████░░   93.84 % 
+Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+MeloSync-Backend         43 mins             ███████████████████████░░   93.84 % 
+MeloSync                 2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
 ```
 
 
