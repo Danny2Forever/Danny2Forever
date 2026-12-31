@@ -25,13 +25,12 @@
 
 ```text
 💬 Programming Languages: 
-Other                    53 mins             ██████████████████████░░░   89.98 % 
-Python                   4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
+Other                    9 mins              ███████████████████░░░░░░   76.04 % 
+Python                   3 mins              ██████░░░░░░░░░░░░░░░░░░░   23.96 % 
 
 🐱‍💻 Projects: 
-MeloSync-Backend         53 mins             ██████████████████████░░░   89.98 % 
-MeloSync                 5 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+MeloSync-Backend         9 mins              ███████████████████░░░░░░   76.04 % 
+MeloSync                 3 mins              ██████░░░░░░░░░░░░░░░░░░░   23.96 % 
 ```
 
 
